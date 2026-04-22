@@ -1,0 +1,2 @@
+# conference-model-api
+カンファレンスシステムAPI
